@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact PrimeFit | Book a Coaching Consultation</title>
+    <meta
+      name="description"
+      content="Get in touch with PrimeFit for coaching consultations, membership info, and personal training support."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <nav class="navbar" aria-label="Main navigation">
+          <div class="brand" aria-label="PRIMEFIT home">
+            <span class="brand-mark">P</span>
+            <span>PRIMEFIT</span>
+          </div>
+
+          <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="programs.html">Programs</a>
+            <a href="about.html">About</a>
+            <a href="index.html#coaching">Coaching</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+          </div>
+
+          <div class="nav-actions">
+            <a class="ghost-btn" href="#contact-form">Book a Visit</a>
+            <a class="primary-btn" href="#contact-form">Join Now</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="contact-page">
+      <section class="contact-hero">
+        <div class="container contact-hero-shell">
+          <div class="contact-copy">
+            <span class="eyebrow">Contact PrimeFit</span>
+            <h1>Let’s build your next breakthrough.</h1>
+            <p>
+              Whether you’re looking for performance coaching, a strength foundation, or a more structured
+              training routine, our team is here to guide you toward measurable results.
+            </p>
+
+            <div class="contact-points">
+              <div class="contact-point">
+                <span class="point-label">Response time</span>
+                <strong>Within 24 hours</strong>
+              </div>
+              <div class="contact-point">
+                <span class="point-label">Location</span>
+                <strong>Downtown Training Studio</strong>
+              </div>
+              <div class="contact-point">
+                <span class="point-label">Consultation</span>
+                <strong>Free 20-minute intro</strong>
+              </div>
+            </div>
+          </div>
+
+          <aside class="contact-card" aria-label="Contact details">
+            <div class="card-top">
+              <span class="section-tag">Connect</span>
+              <h2>We’d love to hear from you.</h2>
+            </div>
+
+            <div class="detail-list">
+              <div class="detail-item">
+                <span class="detail-icon">✦</span>
+                <div>
+                  <small>Email</small>
+                  <a href="mailto:hello@primefit.com">hello@primefit.com</a>
+                </div>
+              </div>
+              <div class="detail-item">
+                <span class="detail-icon">☎</span>
+                <div>
+                  <small>Phone</small>
+                  <a href="tel:+15550198">+1 (555) 0198</a>
+                </div>
+              </div>
+              <div class="detail-item">
+                <span class="detail-icon">⌂</span>
+                <div>
+                  <small>Visit us</small>
+                  <p>248 Harbor Ave, Suite 210<br />Seattle, WA</p>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact-form">
+        <div class="container contact-layout">
+          <div class="form-panel">
+            <div class="section-heading left">
+              <span class="section-tag">Send a message</span>
+              <h2>Book your consultation.</h2>
+            </div>
+
+            <form class="contact-form">
+              <div class="form-grid">
+                <label>
+                  <span>First name</span>
+                  <input type="text" name="first-name" placeholder="Your first name" />
+                </label>
+                <label>
+                  <span>Last name</span>
+                  <input type="text" name="last-name" placeholder="Your last name" />
+                </label>
+                <label>
+                  <span>Email address</span>
+                  <input type="email" name="email" placeholder="you@example.com" />
+                </label>
+                <label>
+                  <span>Phone number</span>
+                  <input type="tel" name="phone" placeholder="(555) 123-4567" />
+                </label>
+              </div>
+
+              <label>
+                <span>Program interest</span>
+                <select name="interest">
+                  <option value="">Select a program</option>
+                  <option>General Fitness</option>
+                  <option>Strength Coaching</option>
+                  <option>Performance Training</option>
+                  <option>Nutrition Guidance</option>
+                  <option>Private Coaching</option>
+                </select>
+              </label>
+
+              <label>
+                <span>Your message</span>
+                <textarea name="message" rows="5" placeholder="Tell us about your goals, timeline, and what support you need."></textarea>
+              </label>
+
+              <button type="submit" class="primary-btn submit-btn">Send enquiry</button>
+            </form>
+          </div>
+
+          <aside class="info-panel" aria-label="Additional contact details">
+            <div class="info-card">
+              <span class="section-tag">Studio hours</span>
+              <ul>
+                <li><span>Monday – Friday</span><strong>6:00 AM – 8:00 PM</strong></li>
+                <li><span>Saturday</span><strong>8:00 AM – 2:00 PM</strong></li>
+                <li><span>Sunday</span><strong>Closed</strong></li>
+              </ul>
+            </div>
+
+            <div class="info-card faq-card">
+              <span class="section-tag">Quick answers</span>
+              <div class="faq-item">
+                <strong>Do you offer trial trainings?</strong>
+                <p>Yes. We offer a complimentary first-session assessment for new members.</p>
+              </div>
+              <div class="faq-item">
+                <strong>Can I speak with a coach before joining?</strong>
+                <p>Absolutely. Book a consultation and we’ll match you with the right program.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
